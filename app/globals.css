@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@plugin '../config/theme.ts';
+
+@source '../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+
+@custom-variant dark (&:is(.dark *));
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+/* 
+
+
+
+@theme {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--color-white);
+  --color-foreground: var(--color-black);
+  --color-primary: var(--color-blue-500);
+}
+
+[data-theme='dark'] {
+  --color-background: var(--color-gray-);
+  --color-foreground: var(--color-white);
+  --color-primary:  var(--color-red-500); 
+} */
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.stack-scope div:has(input){
+  border-radius: 6px;
+}
